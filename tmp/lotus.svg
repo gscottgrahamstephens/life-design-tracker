@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Center Petal -->
+  <path d="M50 80C50 80 32 60 32 42C32 25 50 15 50 15C50 15 68 25 68 42C68 60 50 80 50 80Z" fill="none" stroke="#292524" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Middle Left Petal -->
+  <path d="M50 80C42 77 18 65 18 45C18 32 32 22 38 25C34 35 38 55 50 80Z" fill="none" stroke="#292524" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Middle Right Petal -->
+  <path d="M50 80C58 77 82 65 82 45C82 32 68 22 62 25C66 35 62 55 50 80Z" fill="none" stroke="#292524" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Outer Left Petal -->
+  <path d="M50 80C34 78 10 70 6 52C6 40 20 35 25 38C20 48 28 65 50 80Z" fill="none" stroke="#292524" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Outer Right Petal -->
+  <path d="M50 80C66 78 90 70 94 52C94 40 80 35 75 38C80 48 72 65 50 80Z" fill="none" stroke="#292524" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bottom Left Leaf -->
+  <path d="M50 80C40 82 22 80 14 74C14 74 24 88 50 80Z" fill="none" stroke="#292524" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bottom Right Leaf -->
+  <path d="M50 80C60 82 78 80 86 74C86 74 76 88 50 80Z" fill="none" stroke="#292524" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

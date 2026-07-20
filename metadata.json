@@ -1,0 +1,6 @@
+{
+  "name": "Maṅgala Sutta Life Design Tracker",
+  "description": "An interactive digital tracker and AI coach based on G. Scott Graham's 'Living the Maṅgala Sutta'. Design actionable, resilient habits using the 5-Step Process, SMART filters, and the Minimal/Acceptable/Ideal (MAI) Spectrum.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

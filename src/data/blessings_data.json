@@ -1,0 +1,100 @@
+[
+  {
+    "chapter": 1,
+    "title": "Laying a Strong Foundation",
+    "blessings": [
+      {"id": 1, "pali": "Asevanaa ca baalaana.m", "english": "Not associating with fools"},
+      {"id": 2, "pali": "Pan.ditaana~n ca seyanaa", "english": "Associating with the wise"},
+      {"id": 3, "pali": "Puujaa ca puujaniiyaana.m", "english": "Reverencing those worthy of respect"}
+    ]
+  },
+  {
+    "chapter": 2,
+    "title": "Setting the Right Course",
+    "blessings": [
+      {"id": 4, "pali": "Patiruupadesavaaso", "english": "Residence in a suitable locality"},
+      {"id": 5, "pali": "Pubbe ca katapunataa", "english": "Having made merit in the past"},
+      {"id": 6, "pali": "Attasammaapa.nidhi", "english": "One's mind properly directed"}
+    ]
+  },
+  {
+    "chapter": 3,
+    "title": "Learning with Purpose",
+    "blessings": [
+      {"id": 7, "pali": "Bahusacca~n", "english": "Profound learning"},
+      {"id": 8, "pali": "Bahusippa~n", "english": "Proficiency in one's work"},
+      {"id": 9, "pali": "Vinayo ca susikkhito", "english": "Well-learned moral discipline"},
+      {"id": 10, "pali": "Subhaasitaa ca yaa vaacaa", "english": "Gracious, kindly speech"}
+    ]
+  },
+  {
+    "chapter": 4,
+    "title": "Honoring Life’s Duties",
+    "blessings": [
+      {"id": 11, "pali": "Maataapitu upa.t.thaana.m", "english": "Giving support to parents"},
+      {"id": 12, "pali": "Puttadaarassa sa\"ngaho", "english": "Cherishing spouse and children"},
+      {"id": 13, "pali": "Anaakulaa ca kammantaa", "english": "Business pursuits, peaceful and free from conflicts"}
+    ]
+  },
+  {
+    "chapter": 5,
+    "title": "Living with Integrity",
+    "blessings": [
+      {"id": 14, "pali": "Daana", "english": "Acts of giving"},
+      {"id": 15, "pali": "Dhammacariyaa", "english": "Conduct according to Dhamma"},
+      {"id": 16, "pali": "Naatakaana~n ca sa\"ngaho", "english": "Helping one's relatives"},
+      {"id": 17, "pali": "Anavajjaani kammaani", "english": "Blameless actions"}
+    ]
+  },
+  {
+    "chapter": 6,
+    "title": "Guarding the Path",
+    "blessings": [
+      {"id": 18, "pali": "AArati paapaa", "english": "Shun evil"},
+      {"id": 19, "pali": "Virati paapaa", "english": "Abstain from evil"},
+      {"id": 20, "pali": "Majjapaanaa ca sanamo", "english": "Refraining from intoxicants"},
+      {"id": 21, "pali": "Appamaado ca dhammesu", "english": "Diligence in practice of what is Dhamma"}
+    ]
+  },
+  {
+    "chapter": 7,
+    "title": "Cultivating Inner Nobility",
+    "blessings": [
+      {"id": 22, "pali": "Gaaravo", "english": "Reverence"},
+      {"id": 23, "pali": "Nivaato", "english": "Humility"},
+      {"id": 24, "pali": "Santu.t.thi", "english": "Contentment"},
+      {"id": 25, "pali": "Katanutaa", "english": "Gratefulness"},
+      {"id": 26, "pali": "Kaalena dhammasavana.m", "english": "Timely hearing of the Dhamma"}
+    ]
+  },
+  {
+    "chapter": 8,
+    "title": "Developing Mental Strength",
+    "blessings": [
+      {"id": 27, "pali": "Khantii", "english": "Patience"},
+      {"id": 28, "pali": "Sovacassataa", "english": "Meekness when corrected"},
+      {"id": 29, "pali": "Sama.naana~n ca dassana.m", "english": "Meeting (seeing) monks"},
+      {"id": 30, "pali": "Kaalena dhammasaakacchaa", "english": "Discussing the Dhamma at the proper time"}
+    ]
+  },
+  {
+    "chapter": 9,
+    "title": "Walking the Path",
+    "blessings": [
+      {"id": 31, "pali": "Tapo", "english": "Energetic self-restraint"},
+      {"id": 32, "pali": "Brahmacariyaa", "english": "Holy and chaste life"},
+      {"id": 33, "pali": "Ariyasaccaana dassana.m", "english": "Insight into the Noble Truths"},
+      {"id": 34, "pali": "Nibbaana sacchikiriyaa", "english": "Realization of Nibbāna"}
+    ]
+  },
+  {
+    "chapter": 10,
+    "title": "The Unshakable Mind",
+    "blessings": [
+      {"id": 35, "pali": "Phu.t.thassa lokadhammehi citta.m yassa na kampati", "english": "A mind unshaken by the ups and downs of life"},
+      {"id": 36, "pali": "Asoka.m", "english": "Freedom from sorrow"},
+      {"id": 37, "pali": "Viraja.m", "english": "Freedom from defilements of passion"},
+      {"id": 38, "pali": "Khema.m", "english": "Perfect security"}
+    ]
+  }
+]
